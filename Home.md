@@ -1,1 +1,1 @@
-Welcome to the dh5-wiki wiki!
+Learn about [CHAT](CHAT) or [WAR](WAR).

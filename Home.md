@@ -1,1 +1,1 @@
-Learn about [CHAT](CHAT) or [WAR](WAR).
+Learn about [Chat](Chat) or [WAR](WAR).
